@@ -1,3 +1,5 @@
+<img src="assets/folder-tab.svg" alt="" width="380">
+
 # Practical Agency
 
 Damn Theory, Forget Hype.
